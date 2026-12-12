@@ -8,7 +8,7 @@ I am Norrie Adams, a 15 year old high schooler who goes to River Hill. I am curr
 * Prototyping with Unity
 * Python 
 
-In my freetime, I enjoy running XC/track, playing clarient, and playing video games. 
+In my freetime, I enjoy running XC/track, playing clarient, 3D modeling in Blender, and playing video games. 
 
 I hope you enjoy browsing my profile :)
 
