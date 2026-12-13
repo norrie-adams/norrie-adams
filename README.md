@@ -1,6 +1,6 @@
 ## Howdy 👋
 
-I am Norrie Adams, a 15 year old high schooler who goes to River Hill. I am currently developing Astryx Engine, a custom, 3D C++ engine made with OpenGL. 
+I am Norrie Adams, a 16 year old high schooler who goes to River Hill. I am currently developing Astryx Engine, a custom, 3D C++ engine made with OpenGL. 
 
 ### My Coding Experience:
 * C++ Game Engine Development
